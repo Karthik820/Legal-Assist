@@ -34,7 +34,7 @@ export default function AwarenessPage() {
     },
     {
       id: 3,
-      title: 'Women\'s Rights in Marriage and Divorce',
+      title: "Women's Rights in Marriage and Divorce",
       category: 'family',
       summary: 'Important legal protections for women in marriage, divorce, and inheritance matters.',
       readTime: '7 min read',
@@ -50,7 +50,7 @@ export default function AwarenessPage() {
     },
     {
       id: 5,
-      title: 'What to Do If You\'re Wrongfully Accused',
+      title: "What to Do If You're Wrongfully Accused",
       category: 'criminal',
       summary: 'Steps to take if you are wrongfully accused of a crime and how to protect your rights.',
       readTime: '10 min read',
